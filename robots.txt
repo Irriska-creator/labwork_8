@@ -1,0 +1,7 @@
+user-agent: *
+
+Disallow:/labwork_8/css/
+Disallow:/labwork_8/js/
+Disallow:/labwork_8/images/
+
+Allow:/labwork_8/
