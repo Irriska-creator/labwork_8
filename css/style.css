@@ -26,7 +26,7 @@ header {
 }
 
 .logo {
-    color: #29394d;
+    color: #29394c;
     font-size: 25px;
     font-weight: bold;
     letter-spacing: 3px;
@@ -41,6 +41,7 @@ nav a {
     color: #596b80;
     text-decoration: none;
     font-size: 12px;
+    font-weight: bold;
     margin-left: 25px;
     text-transform: uppercase;
     letter-spacing: 1px;
@@ -90,7 +91,7 @@ nav a:hover {
 
 .description {
     color: #58697e;
-    font-size: 16px;
+    font-size: 17px;
     line-height: 1.7;
     max-width: 350px;
     margin-bottom: 35px;
@@ -175,8 +176,9 @@ footer {
     background-color: #f3f4f7;
     border-top: 1px solid #d5dce5;
     color: #718196;
-    font-size: 10px;
+    font-size: 12px;
     letter-spacing: 2px;
+    font-weight: bold;
 }
 
 
@@ -206,6 +208,7 @@ footer {
 
 .history-text {
     width: 46%;
+    
 }
 
 .history-text h1 {
@@ -223,7 +226,7 @@ footer {
 .history-description {
     max-width: 430px;
     color: #58697e;
-    font-size: 15px;
+    font-size: 17px;
     line-height: 1.7;
     margin-bottom: 30px;
 }
@@ -246,7 +249,7 @@ footer {
 }
 
 .history-dates p {
-    font-size: 11px;
+    font-size: 12px;
     color: #718196;
 }
 
@@ -262,8 +265,6 @@ footer {
     gap: 5%;
     background: linear-gradient(120deg, #dce3ef, #f3f4f7);
 }
-
-/* Фон страницы элементов */
 
 .elements-page {
     position: relative;
@@ -325,7 +326,7 @@ footer {
 .elements-description {
     max-width: 500px;
     color: #58697e;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.6;
     margin-bottom: 25px;
 }
@@ -356,7 +357,7 @@ footer {
 
 .elements-list p {
     color: #718196;
-    font-size: 12px;
+    font-size: 13px;
     line-height: 1.5;
 }
 
@@ -432,15 +433,10 @@ footer {
 .types-description {
     max-width: 500px;
     color: #40566e;
-    font-size: 14px;
+    font-size: 17px;
     line-height: 1.5;
     margin-bottom: 20px;
 }
-
-/* Компактные карточки */
-
-
-/* Сетка направлений */
 
 .types-gallery {
     display: grid;
@@ -486,7 +482,7 @@ footer {
 
 .type-info p {
     color: #62758b;
-    font-size: 11px;
+    font-size: 13px;
     line-height: 1.5;
 }
 
@@ -561,7 +557,7 @@ footer {
 
 .skaters-heading > p:last-child {
     color: #64758a;
-    font-size: 14px;
+    font-size: 13px;
 }
 
 /* Галерея */
@@ -643,32 +639,7 @@ footer {
     }
 }
 
-/* Прокрутка страницы фигуристов */
-
-html {
-    overflow-y: auto;
-}
-
-body {
-    height: auto;
-    min-height: 100vh;
-    overflow-x: hidden;
-    overflow-y: auto;
-}
-
-.skaters-page {
-    height: auto;
-    min-height: calc(100vh - 140px);
-    overflow: visible;
-}
-
-.skaters-gallery {
-    padding-bottom: 30px;
-}
-
-
 /* Плавное появление элементов */
-
 .reveal {
     opacity: 0;
     transform: translateY(25px);
@@ -680,66 +651,36 @@ body {
     transform: translateY(0);
 }
 
-/* Увеличение фотографий при наведении */
-
-main img {
-    cursor: zoom-in;
-}
-
-/* Затемнение фона */
-
+/* Окно увеличения фотографий */
 .lightbox {
     position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(15, 25, 40, 0.9);
-    display: flex;
-    justify-content: center;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.9);
+    display: none;
     align-items: center;
-    padding: 40px;
+    justify-content: center;
     z-index: 9999;
-
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.3s ease, visibility 0.3s ease;
+    padding: 30px;
 }
-
-/* Открытое окно */
 
 .lightbox.active {
-    opacity: 1;
-    visibility: visible;
+    display: flex;
 }
-
-/* Увеличенная фотография */
 
 .lightbox img {
     max-width: 90%;
     max-height: 85vh;
-    width: auto;
-    height: auto;
     object-fit: contain;
-    border-radius: 12px;
-    cursor: default;
-    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+    border-radius: 10px;
 }
-
-/* Кнопка закрытия */
 
 .lightbox-close {
     position: absolute;
-    top: 25px;
-    right: 40px;
-    border: none;
+    top: 20px;
+    right: 30px;
     background: none;
+    border: none;
     color: white;
-    font-size: 45px;
+    font-size: 40px;
     cursor: pointer;
-    line-height: 1;
-}
-
-.lightbox-close:hover {
-    color: #b7c8dc;
 }
