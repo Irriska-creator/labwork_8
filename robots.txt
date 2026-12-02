@@ -5,3 +5,4 @@ Disallow:/labwork_8/js/
 Disallow:/labwork_8/images/
 
 Allow:/labwork_8/
+Sitemap: https://irriska-creator.github.io/labwork_8/sitemap.xml
