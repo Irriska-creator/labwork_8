@@ -13,7 +13,6 @@ body {
     overflow-y: auto;
 }
 
-
 /* Шапка */
 header {
     height: 80px;
@@ -62,7 +61,6 @@ nav a:hover {
     background: linear-gradient(135deg, #dce1ec, #f3f3f5);
 }
 
-/* Текст */
 .hero-text {
     width: 52%;
     position: relative;
@@ -113,9 +111,6 @@ nav a:hover {
     background-color: #526982;
 }
 
-/* Фотография */
-
-/* Главный экран */
 .hero {
     height: calc(100vh - 140px);
     min-height: 450px;
@@ -127,14 +122,12 @@ nav a:hover {
     background: #dce1ec;
 }
 
-/* Текст */
 .hero-text {
     width: 48%;
     position: relative;
     z-index: 2;
 }
 
-/* Фотография на весь экран */
 .hero-image {
     position: absolute;
     top: 0;
@@ -152,7 +145,6 @@ nav a:hover {
     transform: none;
 }
 
-/* Градиент для текста */
 .hero-image::after {
     content: "";
     position: absolute;
@@ -166,7 +158,6 @@ nav a:hover {
     );
 }
 
-/* Подвал */
 footer {
     height: 60px;
     padding: 0 6%;
@@ -182,7 +173,7 @@ footer {
 }
 
 
-/* Страница истории */
+/* История */
 
 .history-page {
     height: calc(100vh - 140px);
@@ -254,7 +245,7 @@ footer {
 }
 
 
-/* Страница элементов */
+/* Элементы */
 
 .elements-page {
     height: calc(100vh - 140px);
@@ -363,7 +354,7 @@ footer {
 
 
 
-/* Страница направлений */
+/* Направления */
 
 .types-page {
     height: calc(100vh - 140px);
@@ -404,8 +395,6 @@ footer {
     );
 }
 
-/* Текстовая область */
-
 .types-content {
     width: 59%;
     position: relative;
@@ -445,8 +434,6 @@ footer {
     margin-bottom: 22px;
 }
 
-/* Карточки */
-
 .type-card {
     display: flex;
     align-items: center;
@@ -458,8 +445,6 @@ footer {
     background: rgba(247, 249, 253, 0.9);
 }
 
-/* Большие фотографии */
-
 .type-card img {
     width: 45%;
     height: 125px;
@@ -467,8 +452,6 @@ footer {
     object-fit: cover;
     border-radius: 10px;
 }
-
-/* Текст карточек */
 
 .type-info {
     flex: 1;
@@ -486,14 +469,9 @@ footer {
     line-height: 1.5;
 }
 
-
-/* Кнопка */
-
 .types-content .button {
     display: inline-block;
 }
-
-/* Небольшие экраны */
 
 @media (max-width: 1100px) {
     .types-content {
@@ -519,7 +497,7 @@ footer {
 }
 
 
-/* Страница фигуристов */
+/* Фигуристы */
 
 .skaters-page {
     min-height: calc(100vh - 140px);
@@ -528,8 +506,6 @@ footer {
     background: linear-gradient(120deg, #e1e6ef, #f3f4f7);
     overflow: visible;
 }
-
-/* Заголовок */
 
 .skaters-heading {
     text-align: center;
@@ -560,15 +536,12 @@ footer {
     font-size: 13px;
 }
 
-/* Галерея */
-
 .skaters-gallery {
     display: grid;
     grid-template-columns: repeat(3, minmax(0, 1fr));
     gap: 25px;
 }
 
-/* Карточки */
 
 .skater-card {
     display: flex;
@@ -581,8 +554,6 @@ footer {
     transition: transform 0.3s, box-shadow 0.3s;
 }
 
-/* Большие фотографии */
-
 .skater-card img {
     width: 100%;
     height: 300px;
@@ -590,9 +561,6 @@ footer {
     object-position: center;
     display: block;
 }
-
-
-/* Подписи */
 
 .skater-info {
     padding: 18px 20px 22px;
@@ -617,8 +585,6 @@ footer {
     line-height: 1.5;
 }
 
-/* Адаптация */
-
 @media (max-width: 1000px) {
     .skaters-gallery {
         grid-template-columns: repeat(2, 1fr);
@@ -639,7 +605,6 @@ footer {
     }
 }
 
-/* Плавное появление элементов */
 .reveal {
     opacity: 0;
     transform: translateY(25px);
@@ -683,4 +648,482 @@ footer {
     color: white;
     font-size: 40px;
     cursor: pointer;
+}
+
+
+/* МОБИЛЬНАЯ ВЕРСИЯ */
+@media (max-width: 600px) {
+
+    body {
+        height: auto;
+        overflow-x: hidden;
+    }
+
+    /* Шапка */
+    header {
+        height: auto;
+        padding: 20px 16px;
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    .logo {
+        font-size: 27px;
+        letter-spacing: 4px;
+    }
+
+    nav {
+        width: 100%;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 14px 18px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 10px;
+        letter-spacing: 0.8px;
+    }
+
+    /* Главная страница */
+    .hero {
+        height: auto;
+        min-height: 0;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 35px 22px 0;
+        overflow: hidden;
+    }
+
+    .hero-text {
+        width: 100%;
+    }
+
+    .small-title {
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 22px;
+    }
+
+    .hero h1 {
+        font-size: clamp(34px, 9vw, 40px);
+        line-height: 1.12;
+        letter-spacing: -1.5px;
+        margin-bottom: 20px;
+    }
+
+    .hero h1 br {
+        display: none;
+    }
+
+    .description {
+        max-width: 100%;
+        font-size: 16px;
+        line-height: 1.55;
+        margin-bottom: 22px;
+    }
+
+    .button {
+        padding: 14px 18px;
+        font-size: 10px;
+    }
+
+    /* Фотография */
+    .hero-image {
+        position: relative;
+        top: auto;
+        left: auto;
+        width: calc(100% + 44px);
+        height: clamp(230px, 65vw, 300px);
+        margin: 28px -22px 0;
+    }
+
+    .hero-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: center;
+    }
+
+    .hero-image::after {
+        background: linear-gradient(
+            to bottom,
+            #dce1ec 0%,
+            rgba(220, 225, 236, 0.2) 25%,
+            transparent 55%
+        );
+    }
+
+    .background-number {
+        display: none;
+    }
+
+    /* Подвал */
+    footer {
+        height: auto;
+        padding: 20px 15px;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+        font-size: 9px;
+        line-height: 1.5;
+    }
+}
+
+
+/* МОБИЛЬНАЯ ВЕРСИЯ — ИСТОРИЯ */
+@media (max-width: 600px) {
+
+    .history-page {
+        height: auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 38px 22px 45px;
+        gap: 0;
+        background: linear-gradient(145deg, #e1e6ef, #f3f4f7);
+    }
+
+    /* Позволяем элементам текста менять порядок */
+    .history-text {
+        display: contents;
+        width: 100%;
+    }
+
+    .history-text > .small-title {
+        order: 1;
+        font-size: 10px;
+        letter-spacing: 3px;
+        margin-bottom: 20px;
+    }
+
+    /* Заголовок */
+    .history-text h1 {
+        order: 2;
+        font-size: clamp(30px, 8vw, 36px);
+        line-height: 1.15;
+        letter-spacing: -1.2px;
+        margin-bottom: 18px;
+    }
+
+    .history-text h1 br {
+        display: none;
+    }
+
+    .history-text h1 span {
+        display: block;
+        margin-top: 4px;
+    }
+
+    /* Описание */
+    .history-description {
+        order: 3;
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.65;
+        margin-bottom: 24px;
+    }
+
+    /* Фотография */
+    .history-image {
+        order: 4;
+        width: 100%;
+        height: auto;
+        margin-bottom: 30px;
+        border-radius: 6px;
+        overflow: hidden;
+        box-shadow: 0 8px 24px rgba(41, 57, 77, 0.12);
+    }
+
+    .history-image img {
+        display: block;
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    /* Хронология */
+    .history-dates {
+        order: 5;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 8px;
+        margin-bottom: 28px;
+    }
+
+    .history-dates div {
+        padding: 12px 8px;
+        border-left: none;
+        border-top: 2px solid #9aacc3;
+        background: rgba(255, 255, 255, 0.4);
+    }
+
+    .history-dates h2 {
+        font-size: 13px;
+        margin-bottom: 8px;
+    }
+
+    .history-dates p {
+        font-size: 11px;
+        line-height: 1.4;
+    }
+
+    /* Кнопка */
+    .history-text > .button {
+        order: 6;
+        align-self: flex-start;
+    }
+
+}
+
+
+/* МОБИЛЬНАЯ ВЕРСИЯ — ЭЛЕМЕНТЫ */
+@media (max-width: 600px) {
+
+    .elements-page {
+        height: auto;
+        min-height: 0;
+        display: flex;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 0 22px 40px;
+        gap: 0;
+        overflow: hidden;
+        background: linear-gradient(145deg, #e1e6ef, #f3f4f7);
+    }
+
+    /* Фотография */
+    .elements-background {
+        position: relative;
+        order: 1;
+        width: calc(100% + 44px);
+        height: 220px;
+        margin: 0 -22px 30px;
+        flex-shrink: 0;
+        overflow: hidden;
+    }
+
+    .elements-background img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: 25% center;
+    }
+
+    .elements-background::after {
+        background: linear-gradient(
+            to bottom,
+            transparent 65%,
+            #e8eaf1 100%
+        );
+    }
+
+    /* Текстовые элементы */
+    .elements-text {
+        display: contents;
+        width: 100%;
+        margin: 0;
+    }
+
+    .elements-text .small-title {
+        order: 2;
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        line-height: 1.6;
+        margin-bottom: 18px;
+    }
+
+    .elements-text h1 {
+        order: 3;
+        font-size: clamp(32px, 8vw, 38px);
+        line-height: 1.12;
+        letter-spacing: -1.2px;
+        margin-bottom: 20px;
+    }
+
+    .elements-text h1 br {
+        display: none;
+    }
+
+    .elements-text h1 span {
+        display: block;
+        margin-top: 3px;
+    }
+
+    .elements-description {
+        order: 4;
+        max-width: 100%;
+        font-size: 15px;
+        line-height: 1.65;
+        margin-bottom: 26px;
+    }
+
+    /* Карточки элементов */
+    .elements-list {
+        order: 5;
+        display: flex;
+        flex-direction: column;
+        gap: 0;
+        width: 100%;
+        margin-bottom: 28px;
+    }
+
+    .elements-list div {
+        display: grid;
+        grid-template-columns: 38px 1fr;
+        column-gap: 12px;
+        padding: 17px 12px;
+        border-left: none;
+        border-bottom: 1px solid rgba(112, 134, 159, 0.3);
+        background: rgba(255, 255, 255, 0.3);
+    }
+
+    .elements-list h2 {
+        grid-column: 1;
+        grid-row: 1 / 3;
+        font-size: 12px;
+        padding-top: 3px;
+    }
+
+    .elements-list h3 {
+        grid-column: 2;
+        font-size: 16px;
+        margin-bottom: 6px;
+    }
+
+    .elements-list p {
+        grid-column: 2;
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    /* Кнопка */
+    .elements-text > .button {
+        order: 6;
+        justify-self: start;
+        align-self: flex-start;
+        font-size: 10px;
+        padding: 15px 18px;
+        line-height: 1.5;
+    }
+}
+
+
+/* МОБИЛЬНАЯ ВЕРСИЯ — НАПРАВЛЕНИЯ */
+@media (max-width: 600px) {
+
+    .types-page {
+        height: auto;
+        min-height: 0;
+        display: block;
+        padding: 30px 18px 45px;
+        overflow: hidden;
+        background: #e8eaf1;
+    }
+
+    /* Фоновое изображение */
+    .types-background {
+        position: absolute;
+        inset: 0;
+    }
+
+    .types-background img {
+        object-fit: cover;
+        object-position: center;
+        opacity: 0.35;
+    }
+
+    .types-background::after {
+        background: linear-gradient(
+            to bottom,
+            rgba(232, 238, 248, 0.65),
+            rgba(232, 238, 248, 0.88) 45%,
+            rgba(232, 238, 248, 0.75)
+        );
+    }
+
+    /* Основное содержимое */
+    .types-content {
+        width: 100%;
+        padding: 0;
+        margin: 0;
+    }
+
+    .types-content .small-title {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        margin-bottom: 18px;
+    }
+
+    .types-content h1 {
+        font-size: clamp(32px, 8vw, 38px);
+        line-height: 1.12;
+        letter-spacing: -1px;
+        margin: 0 0 18px;
+    }
+
+    .types-content h1 span {
+        display: inline;
+    }
+
+    .types-description {
+        font-size: 15px;
+        line-height: 1.6;
+        margin-bottom: 26px;
+    }
+
+    /* Карточки */
+    .types-gallery {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 14px;
+        width: 100%;
+        margin: 0 0 25px;
+    }
+
+    .type-card {
+        display: grid;
+        grid-template-columns: 38% 1fr;
+        align-items: center;
+        gap: 16px;
+        width: 100%;
+        min-height: 135px;
+        padding: 14px;
+        border-radius: 20px;
+        background: rgba(248, 250, 253, 0.94);
+        border: 1px solid rgba(255,255,255,0.95);
+        box-shadow: 0 5px 18px rgba(41,57,77,0.06);
+    }
+
+    .type-card img {
+        width: 100%;
+        height: 105px;
+        object-fit: contain;
+        border-radius: 12px;
+    }
+
+    .type-info {
+        min-width: 0;
+    }
+
+    .type-info h2 {
+        font-size: 16px;
+        line-height: 1.3;
+        margin-bottom: 8px;
+    }
+
+    .type-info p {
+        font-size: 13px;
+        line-height: 1.5;
+    }
+
+    .types-content .button {
+        display: inline-block;
+        max-width: 100%;
+        padding: 14px 17px;
+        font-size: 10px;
+        line-height: 1.5;
+    }
 }
