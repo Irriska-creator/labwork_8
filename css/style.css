@@ -1127,3 +1127,23 @@ footer {
         line-height: 1.5;
     }
 }
+
+/* Исправление контрастности текста */
+p.small-title,
+p.description {
+    color: #34485f;
+}
+
+/* Контрастность кнопки */
+a.button {
+    background-color: #526b8a;
+    color: #ffffff;
+}
+
+/* Читаемость текста в подвале */
+footer p {
+    color: #243447;
+    background-color: rgba(245, 248, 252, 0.9);
+    padding: 6px 10px;
+    border-radius: 4px;
+}
