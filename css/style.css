@@ -1147,3 +1147,82 @@ footer p {
     padding: 6px 10px;
     border-radius: 4px;
 }
+
+
+/* ИНФОРМАЦИОННЫЙ РАЗДЕЛ */
+
+.about-section {
+    padding: 85px 8% 35px;
+    background: linear-gradient(135deg, #e8eaf1, #f3f4f7);
+    color: #29394d;
+}
+
+.about-heading {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.about-label {
+    color: #71869f;
+    font-size: 11px;
+    letter-spacing: 4px;
+    margin-bottom: 20px;
+}
+
+.about-heading h2 {
+    font-size: clamp(32px, 4vw, 46px);
+    font-weight: 600;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.about-subtitle {
+    color: #718196;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+}
+
+.about-content {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    gap: 35px;
+    max-width: 1050px;
+    margin: 0 auto;
+}
+
+.about-number {
+    font-size: 70px;
+    font-weight: 300;
+    color: #a7b7ca;
+    border-right: 1px solid #cbd4df;
+    padding-right: 25px;
+}
+
+.about-text h3 {
+    font-size: 25px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    color: #29394d;
+}
+
+.about-text p {
+    color: #526579;
+    font-size: 16px;
+    line-height: 1.85;
+    text-align: justify;
+    margin-bottom: 20px;
+}
+
+.about-bottom {
+    max-width: 1250px;
+    margin: 65px auto 0;
+    padding: 20px 0;
+    border-top: 1px solid #cbd4df;
+    display: flex;
+    justify-content: space-between;
+    color: #526579;
+    font-size: 10px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
